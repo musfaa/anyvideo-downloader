@@ -1,5 +1,5 @@
 FROM python:3.12-slim-bookworm
-LABEL org.opencontainers.image.source="https://github.com/aethernode42/anyvideo-downloader" \
+LABEL org.opencontainers.image.source="https://github.com/musfaa/anyvideo-downloader" \
       org.opencontainers.image.description="AnyVideo Downloader: paste a link, download the video." \
       org.opencontainers.image.licenses="MIT"
 

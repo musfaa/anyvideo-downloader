@@ -19,7 +19,7 @@ Run `uvx --version` and `ffmpeg -version`.
 Use this command prefix everywhere below:
 
 ```
-uvx --from git+https://github.com/aethernode42/anyvideo-downloader anyvideo
+uvx --from git+https://github.com/musfaa/anyvideo-downloader anyvideo
 ```
 
 The first run takes a minute while uv installs the dependencies. Later runs are fast.

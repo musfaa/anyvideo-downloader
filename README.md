@@ -1,13 +1,13 @@
 # AnyVideo Downloader
 
-[![CI](https://github.com/aethernode42/anyvideo-downloader/actions/workflows/ci.yml/badge.svg)](https://github.com/aethernode42/anyvideo-downloader/actions/workflows/ci.yml)
+[![CI](https://github.com/musfaa/anyvideo-downloader/actions/workflows/ci.yml/badge.svg)](https://github.com/musfaa/anyvideo-downloader/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A free, open-source video downloader. Paste a link, pick a quality, and get an MP4, MP3 or M4A. It works with YouTube, TikTok, Instagram, Facebook, X, Vimeo, Dailymotion, Twitch, SoundCloud and [1,800+ other sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md), plus most pages that have a plain HTML5 video.
 
 It runs on your own computer, so it's free for everyone: no ads, no sign-up, no limits, and your links never pass through someone else's server.
 
-**Website: https://aethernode42.github.io/anyvideo-downloader/**
+**Website: https://musfaa.github.io/anyvideo-downloader/**
 
 ![AnyVideo Downloader screenshot](docs/screenshot.jpg)
 
@@ -26,7 +26,7 @@ Most options need two free tools: [uv](https://docs.astral.sh/uv/getting-started
 ### Web app
 
 ```
-uvx --from git+https://github.com/aethernode42/anyvideo-downloader anyvideo
+uvx --from git+https://github.com/musfaa/anyvideo-downloader anyvideo
 ```
 
 This opens http://127.0.0.1:8765 in your browser. Paste a link and choose **Best quality**, a resolution, **MP3** or **M4A**, or any format from the table. Press Ctrl+C in the terminal to stop it.
@@ -36,7 +36,7 @@ This opens http://127.0.0.1:8765 in your browser. Paste a link and choose **Best
 Install the `anyvideo` command once:
 
 ```
-uv tool install git+https://github.com/aethernode42/anyvideo-downloader
+uv tool install git+https://github.com/musfaa/anyvideo-downloader
 ```
 
 Then:
@@ -57,7 +57,7 @@ Update to the newest version (and newest yt-dlp) with `uv tool upgrade anyvideo-
 
 Works in Chrome, Edge, Brave and Firefox (128+). It adds a toolbar button (**Download best quality**, **MP3**, **Choose quality**) and a **Download with AnyVideo** item to the right-click menu on pages, links and videos. It sends the page to the AnyVideo web app running on your computer, so start the [web app](#web-app) first. The popup shows whether it's running.
 
-1. Download `anyvideo-extension-*.zip` from the [latest release](https://github.com/aethernode42/anyvideo-downloader/releases/latest) and unzip it. Or use the [`extension`](extension) folder from a clone of this repo.
+1. Download `anyvideo-extension-*.zip` from the [latest release](https://github.com/musfaa/anyvideo-downloader/releases/latest) and unzip it. Or use the [`extension`](extension) folder from a clone of this repo.
 2. **Chrome, Edge or Brave:** open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the unzipped folder.
 3. **Firefox:** open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and choose `manifest.json`. Firefox removes temporary add-ons when it restarts; a permanent install needs the add-on to be signed by Mozilla, which is free.
 
@@ -68,13 +68,13 @@ To use an AnyVideo server instead of your own computer, open **Settings** in the
 In [Claude Code](https://claude.com/claude-code):
 
 ```
-/plugin install anyvideo-downloader --marketplace aethernode42/anyvideo-downloader
+/plugin install anyvideo-downloader --marketplace musfaa/anyvideo-downloader
 ```
 
 On older versions of Claude Code, use two steps:
 
 ```
-/plugin marketplace add aethernode42/anyvideo-downloader
+/plugin marketplace add musfaa/anyvideo-downloader
 /plugin install anyvideo-downloader@anyvideo
 ```
 
@@ -85,7 +85,7 @@ Then just ask, for example: *"download https://youtu.be/... as MP3 into my Music
 The image includes ffmpeg and Deno:
 
 ```
-docker run -p 8000:8000 ghcr.io/aethernode42/anyvideo-downloader
+docker run -p 8000:8000 ghcr.io/musfaa/anyvideo-downloader
 ```
 
 Open http://127.0.0.1:8000.
@@ -93,7 +93,7 @@ Open http://127.0.0.1:8000.
 ### From source
 
 ```
-git clone https://github.com/aethernode42/anyvideo-downloader.git
+git clone https://github.com/musfaa/anyvideo-downloader.git
 cd anyvideo-downloader
 uv run anyvideo
 ```

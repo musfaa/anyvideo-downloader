@@ -2,7 +2,7 @@
   "name": "anyvideo",
   "description": "AnyVideo Downloader: download videos or audio from 1,800+ sites by asking Claude.",
   "owner": {
-    "name": "aethernode42"
+    "name": "musfaa"
   },
   "plugins": [
     {
